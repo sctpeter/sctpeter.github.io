@@ -305,6 +305,8 @@ Load Balancing for RUD/RUDI traffic
 - NSCC and RCCC are both optimistic and start at full rate. The starting window is "a window that is at or slightly larger than the BDP". This BDP (bandwidth delay product) is first configured uniformly and then adjusted to the actual situation.
 - NSCC is designed to work together with ECN-based load balancing. For light congestion indicated only by ECN and not by high delay, NSCC does not react, the reason being that load balancing should first get the chance to route around it before the aggregate rate is reduced. After an ACK carrying a congestion mark is received, that EV is not reused for at least one RTT. But when the majority of paths are congested, the signal is considered saturated, skipping congested paths is no longer effective, and the reduction is left to the aggregate window.
 
+For more details, see the [Ultra Ethernet Specification v1.0.1](https://ultraethernet.org/wp-content/uploads/sites/20/2025/09/Updated-9.5.25-UE-Specification-1.0.1.pdf).
+
 ## My Thoughts and Open Questions
 
 - The table in Section 3.1.3 of the paper differs from what I derived. The paper's table is below.

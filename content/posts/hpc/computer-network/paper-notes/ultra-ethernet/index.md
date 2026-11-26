@@ -307,6 +307,8 @@ Load Balancing for RUD/RUDI traffic
 - NSCC 和 RCCC 都是乐观的，以满速起步，起始窗口是 "a window that is at or slightly larger than the BDP"，这个BDP(bandwidth delay product)是先统一配置然后依据具体情况调节的。
 - NSCC 被设计成能与基于 ECN 的负载均衡配合。只有 ECN、延迟不高的轻度拥塞，NSCC 不作反应，理由是这种情况要先给负载均衡绕开的机会，再降总速率。收到带拥塞标记的 ACK 后，该 EV 至少一个 RTT 内不再使用；但多数路径都拥塞时，认为信号已饱和，跳过拥塞路径不再有效，交给总窗口去降。
 
+更多细节见 [Ultra Ethernet Specification v1.0.1](https://ultraethernet.org/wp-content/uploads/sites/20/2025/09/Updated-9.5.25-UE-Specification-1.0.1.pdf)。
+
 ## 我的思考与疑问
 
 - 原文中3.1.3的表格与我分析出来的不一样，原文表格如下
