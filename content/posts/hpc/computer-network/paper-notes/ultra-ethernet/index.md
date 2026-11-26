@@ -6,6 +6,8 @@ categories:
 title: 'Ultra Ethernet’s Design Principles and Architectural Innovations 学习笔记'
 ---
 
+> 本笔记是对 Torsten Hoefler 等的论文《Ultra Ethernet's Design Principles and Architectural Innovations》（[arXiv:2508.08906v1](https://arxiv.org/abs/2508.08906v1)，2025）的学习整理。原文以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可发布，文中图片取自原文。文字内容包含我自己的整理与思考。
+
 ## 读论文方法心得
 
 - 遇到不懂的其实可以先标记一下然后继续往下读，很多时候下面有解释

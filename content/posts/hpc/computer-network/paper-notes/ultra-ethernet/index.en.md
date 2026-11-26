@@ -6,6 +6,8 @@ categories:
 title: 'Study Notes: Ultra Ethernet''s Design Principles and Architectural Innovations'
 ---
 
+> These notes are based on Torsten Hoefler et al., “Ultra Ethernet's Design Principles and Architectural Innovations” ([arXiv:2508.08906v1](https://arxiv.org/abs/2508.08906v1), 2025). The original paper is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), and the figures in this post are taken from it. The text includes my own organization and reflections.
+
 ## Lessons on How to Read a Paper
 
 - When you hit something you do not understand, mark it and keep reading. Very often the explanation comes later.
