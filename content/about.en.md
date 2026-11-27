@@ -19,6 +19,8 @@ I'm a junior undergraduate at Zhejiang University.
 
 ## Foreword
 
+### Original Version
+
 People always need some dreams of their own to pursue. Studying for the sake of GPA easily feels dull; studying for a dream, however hard, is a joy.
 
 I do have dreams. Yet lately I've been feeling lost, because AI is advancing so fast. In the age of AI, what can we do?
@@ -56,6 +58,10 @@ In this society, people always need help from others, or help others to create v
 I'm a bit clearer now about what I should do, but which research direction exactly? Should I continue with HPC-AI, work on high-performance networking, do AI safety, embodied intelligence, or stay in BME and work on related things such as brain-computer interfaces?
 
 I don't have an answer yet. I'll walk the road and watch as I go. At least for now, I have the courage to set out again.
+
+### Addendum
+
+I later decided to pursue high-performance networking. First, I have hands-on operations experience in networking, and I am interested in improving data center network performance. Second, I believe high-performance networking plays a critical role in AI training, and that work involving stability at scale, hardware-software co-design, and long-term iteration is not so easily replaced by AI. I find this kind of work meaningful, and it is the work I hope to do.
 
 ## Contact
 
