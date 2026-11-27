@@ -13,3 +13,5 @@
   translation: "或用 RSS 阅读器订阅："
 - id: views
   translation: "{n} 次阅读"
+- id: highlights
+  translation: "经历"

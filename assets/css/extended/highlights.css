@@ -1,0 +1,33 @@
+.main:has(.highlights) { max-width: none; padding-inline: 0; }
+.highlights { height: 600vh; }
+.highlights-stage {
+    position: sticky; top: 0; height: 100vh; height: 100svh;
+    overflow: hidden; display: grid; align-items: center;
+}
+.highlights h2 {
+    position: absolute; left: clamp(2rem, 6vw, 5rem); top: 10%;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+.highlights ol {
+    position: relative; display: flex; width: max-content;
+    list-style: none; margin: 0; padding: 0 clamp(10vw, 16vw, 20vw);
+    background: linear-gradient(var(--border),var(--border)) center / 100% 1px no-repeat;
+}
+.highlights li {
+    position: relative; width: clamp(280px, 40vw, 400px);
+    height: min(400px, 64svh); text-align: center;
+    font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: 650;
+}
+.highlights li::after {
+    content: ''; position: absolute; top: 50%; left: 50%;
+    width: 12px; height: 12px; transform: translate(-50%,-50%);
+    border: 2px solid var(--primary); border-radius: 50%; background: var(--theme);
+}
+.highlights li div {
+    position: absolute; bottom: 50%; width: 100%; padding: 0 1rem min(7vh, 4rem);
+    background: linear-gradient(var(--border),var(--border)) center bottom / 1px min(5vh, 3rem) no-repeat;
+}
+.highlights li:nth-child(even) div {
+    bottom: auto; top: 50%; padding: min(7vh, 4rem) 1rem 0; background-position: center top;
+}
+.highlights time { font: 600 .85rem monospace; color: var(--secondary); }

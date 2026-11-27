@@ -13,3 +13,5 @@
   translation: "Or subscribe with an RSS reader: "
 - id: views
   translation: "{n} views"
+- id: highlights
+  translation: "Highlights"
