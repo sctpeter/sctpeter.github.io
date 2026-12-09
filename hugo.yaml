@@ -40,7 +40,7 @@ languages:
     params:
       # 邮件订阅（follow.it）：订阅表单的 action 地址，留空则文章末尾只显示 RSS
       followit:
-        formAction: "https://api.follow.it/subscription-form/bURLL0RLTS9OU0NSZHRuZ05rYndHd2E2NFdHRjZLQjBrQUZ0N2FOWTV6cEYweTZhdmV3bi9sUmwzZHk2WVFkdXJzVnlMbW8wQVg3VUc0WGxGZVpHTmVOeTIyUUhEOUNsSE85YlpnaDB4N3dicEY5OVhxNHpPZnRsejdmTTdXQWp8QnUyNEEvKzUvekZVWTd3YkJQN1NidDhoaU9LdkFpWmRDMU50UFpuRHByTT0=/8"
+        formAction: "https://api.follow.it/subscription-form/RS9lNlNPdndmeUltaWdVRjJIWmkzOW54bFRRMnRXc1RMT0VKL0pPaEw3OWUyTEtJSEcvZktDVzlEVXI5Vllnc2pzU291M0FVMjBnZ09Sc0thcFNFODV6NWt0cDFrMVNCSnI5L0RIQUpZRFppYnk4ZFZtWlZ5aUEzalN6VVBOSmh8TVhYRDVBTmYrYjNsY25RdmRNRDJkTnZJRzRrb0tsZG00N1J2ZlpZelR0Zz0=/8"
       profileMode:
         enabled: true
         title: sctpeter
@@ -88,7 +88,7 @@ languages:
     params:
       # 英文订阅源（/en/posts/index.xml）对应的 follow.it 表单，与中文订阅者名单相互独立
       followit:
-        formAction: "https://api.follow.it/subscription-form/b2x1QTg4aGg0M0dBRUdRYmk4VHh2b3RMbjFTVTVCZlM4MVhiQjV5MGpqWFlQQ2NsM0ZicnFVaUIrQjF0SVlGc1kvdzlIQU0yWkl6a1VSUnNTMnlWa3RRS0dwQm1xbGREbnpOeTdMMWVlTDFKdFZ3eE45RmRvTFRZcitUcDRZWEt8cnhrQnJ0Zm9lbHhsblhRQzFBbjlyS2VvRDNSRDNOcFdJZG1PYURLK0RrQT0=/8"
+        formAction: "https://api.follow.it/subscription-form/aFU5ZDdFUzdMSGd0RFdJSEtUSkxlemZpR093ci9TV1NteFNIQytUcGN4OFladmJPMWx1TGVLUFVtZUI5emt4Y21VUWVrdk1WQWNOTTZCVVJsSUNTRzBxSVRocXFUM2FWM2VibkkxZy9uWmlXN0lDTHdxV2QvYjhYWm5JT0FKSDF8ZXd2NFZWcnAzOGpTRjU0S0ppZC9QMjRIU1lFQmNEK21Rak9BR200dE0rOD0=/8"
       profileMode:
         enabled: true
         title: sctpeter
