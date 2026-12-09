@@ -1,3 +1,8 @@
+{{- if and .IsSection (eq .Path "/posts") }}
+{{- with index (dict "zh" "6pjfZkl5Ac31TWXDShjS" "en" "TNzL4FJleSxAjf4ESJKr") .Lang }}
+<meta name="follow.it-verification-code" content="{{ . }}">
+{{- end }}
+{{- end }}
 {{- /* 语言自动切换：首次访问时按浏览器语言跳转到对应译文；用户手动点过语言切换后记住选择，不再自动跳转 */ -}}
 {{- $alt := dict }}
 {{- /* 只在当前页面有译文时跳转，没有译文的文章保持原样 */ -}}
