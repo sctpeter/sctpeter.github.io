@@ -1,4 +1,4 @@
-baseURL: https://sctpeter.github.io/
+baseURL: https://sctpeter.com/
 defaultContentLanguage: zh
 # 中文在根路径（/posts/...），英文在 /en/ 下
 defaultContentLanguageInSubdir: false
@@ -64,7 +64,7 @@ languages:
         - name: email
           url: mailto:sctpeter528@gmail.com
         - name: rss
-          url: https://sctpeter.github.io/posts/index.xml
+          url: https://sctpeter.com/posts/index.xml
     menus:
       main:
         - name: 文章
@@ -112,7 +112,7 @@ languages:
         - name: email
           url: mailto:sctpeter528@gmail.com
         - name: rss
-          url: https://sctpeter.github.io/en/posts/index.xml
+          url: https://sctpeter.com/en/posts/index.xml
     menus:
       main:
         - name: Posts
